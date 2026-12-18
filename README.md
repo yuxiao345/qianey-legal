@@ -10,6 +10,7 @@
 |---|---|
 | `privacy.html` | **隐私政策 URL**（送审阻断项，所有 App 必填） |
 | `support.html` | **支持 URL** |
+| `app.html` | **下载 / 分享页**：带 Open Graph 标签，链接发到微信等平台会渲染成带缩略图的卡片（`share/card.png` 海报图，`share/icon.jpg` App 图标） |
 | `index.html` | 站点首页，给从根路径点进来的人（含 App Store 审核员）一个入口 |
 
 ## 占位符（已填）
